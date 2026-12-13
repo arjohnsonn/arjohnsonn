@@ -25,8 +25,8 @@
 <!-- Streak Stats -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=arjohnsonn&amp;theme=github-dark-blue&amp;hide_border=true" />
-    <img src="https://streak-stats.demolab.com?user=arjohnsonn&amp;theme=default&amp;hide_border=true" alt="GitHub streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=arjohnsonn&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=e0457b&amp;fire=ffa94d&amp;currStreakLabel=ff6b9a&amp;sideNums=b77cff" />
+    <img src="https://streak-stats.demolab.com?user=arjohnsonn&amp;theme=default&amp;hide_border=true&amp;ring=d63a72&amp;fire=e8760f&amp;currStreakLabel=d63a72&amp;sideNums=7b2cd6" alt="GitHub streak" />
   </picture>
 </p>
 

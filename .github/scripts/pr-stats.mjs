@@ -60,8 +60,8 @@ for (let i = series.length - (series.at(-1) ? 1 : 2); i >= 0 && series[i] > 0; i
 const mergeRate = total ? Math.round((merged / total) * 100) : 0;
 
 const THEMES = {
-  light: { bg: "#ffffff", border: "#d0d7de", text: "#1f2328", muted: "#59636e", levels: ["#ebedf0", "#b6d7fb", "#6aaef5", "#2a86ea", "#0a5cc2"] },
-  dark: { bg: "#0d1117", border: "#30363d", text: "#e6edf3", muted: "#9198a1", levels: ["#161b22", "#0c3a6b", "#1366c2", "#2f86f0", "#7cc0ff"] },
+  light: { bg: "#ffffff", border: "#d0d7de", text: "#1f2328", muted: "#59636e", accent: ["#7b2cd6", "#d63a72", "#e8760f"], levels: ["#ebedf0", "#e2d1fb", "#a66bf0", "#e0457b", "#f5891f"] },
+  dark: { bg: "#0d1117", border: "#30363d", text: "#e6edf3", muted: "#9198a1", accent: ["#a35cff", "#e0457b", "#ffa94d"], levels: ["#161b22", "#3b2266", "#8a2be2", "#e0457b", "#ffa94d"] },
 };
 const level = (count) => (count === 0 ? 0 : count === 1 ? 1 : count <= 3 ? 2 : count <= 5 ? 3 : 4);
 
@@ -112,9 +112,10 @@ function render(theme) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${windowTotal} pull requests by ${USER} in the last ${WEEKS} weeks">
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: ${t.text}; }
-.title { font-size: 17px; font-weight: 600; }
+.title { font-size: 17px; font-weight: 600; fill: url(#accent); }
 .label { font-size: 12px; fill: ${t.muted}; }
 </style>
+<defs><linearGradient id="accent" x1="0" x2="1">${t.accent.map((c, i) => `<stop offset="${i / (t.accent.length - 1)}" stop-color="${c}"/>`).join("")}</linearGradient></defs>
 <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="10" fill="${t.bg}" stroke="${t.border}"/>
 <text x="${pad}" y="40" class="title">${windowTotal.toLocaleString("en-US")} pull requests in the last ${WEEKS} weeks</text>
 <text x="${width - pad}" y="40" class="label" text-anchor="end">${avg30} / day lately · updated ${label(today, { month: "short", day: "numeric" })}</text>
