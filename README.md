@@ -49,36 +49,6 @@
   </picture>
 </p>
 
-<!-- Experience -->
-<h3 align="center">Experience</h3>
-<p align="center">
- <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white">
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white">
-  <img src="https://img.shields.io/badge/lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white">
-  <img src="https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=white">
-  <img src="https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=robloxstudio&logoColor=white">
-  <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white">
-  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white">
-  <img src="https://img.shields.io/badge/Discord.JS-7289DA?style=for-the-badge&logo=Discord&logoColor=white">
-  <img src="https://img.shields.io/badge/Heroku-6762A6?style=for-the-badge&logo=Heroku&logoColor=white">
-  <img src="https://img.shields.io/badge/TailwindCSS-00BCFF?style=for-the-badge&logo=TailwindCSS&logoColor=white">
-  <img src="https://img.shields.io/badge/Figma-874FFF?style=for-the-badge&logo=Figma&logoColor=white">
-  <img src="https://img.shields.io/badge/C-00589C?style=for-the-badge&logo=C&logoColor=white">
-  <img src="https://img.shields.io/badge/React_Native-363636?style=for-the-badge&logo=React&logoColor=white">
-  <img src="https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=Expo&logoColor=white">
-  <img src="https://img.shields.io/badge/React-58C4DC?style=for-the-badge&logo=React&logoColor=white">
-  <img src="https://img.shields.io/badge/Next-000000?style=for-the-badge&logo=Nextdotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/TypeScript-3078C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=Supabase&logoColor=white">
-  <img src="https://img.shields.io/badge/Vite-7983F4?style=for-the-badge&logo=Vite&logoColor=white">
-  <img src="https://img.shields.io/badge/Assembly-363636?style=for-the-badge&logo=AArch64&logoColor=white">
-</p>
-
 <!-- Socials -->
 <h3 align="center">Contact Me</h3>
 <p align="center">
