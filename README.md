@@ -1,6 +1,6 @@
 <!-- Typing Animation -->
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=1000&size=25&duration=3000&pause=1000&color=0983F7&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+GitHub!;Feel+free+to+view+my+projects+%3A);Support+by+a+star+or+follow!;Thanks+for+viewing+my+profile!" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=1000&size=25&duration=3000&pause=1000&color=A35CFF&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+GitHub!;Feel+free+to+view+my+projects+%3A);Thanks+for+viewing+my+profile!" alt="Typing SVG" /></a>
 </p>
 
 <!-- Contribution Snake -->
