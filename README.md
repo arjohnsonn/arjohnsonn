@@ -7,12 +7,6 @@
 ![GitHub Contribution Snake](https://raw.githubusercontent.com/arjohnsonn/arjohnsonn/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
 ![GitHub Contribution Snake](https://raw.githubusercontent.com/arjohnsonn/arjohnsonn/output/github-contribution-grid-snake.svg#gh-light-mode-only)
 
-<!-- Badges -->
-<p align="center">
-  <img href="https://github.com/arjohnsonn" src="https://img.shields.io/github/followers/arjohnsonn?logo=GitHub&style=for-the-badge" alt="GitHub followers">
-  <img href="https://github.com/arjohnsonn" src="https://img.shields.io/github/stars/arjohnsonn?logo=github&style=for-the-badge" alt="GitHub Stars"> 
-</p>
-
 <!-- PR Heatmap -->
 <p align="center">
   <picture>
