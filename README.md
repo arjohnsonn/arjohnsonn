@@ -45,7 +45,7 @@
 <!-- Socials -->
 <h3 align="center">Contact Me</h3>
 <p align="center">
-  <a align="center" href="https://www.linkedin.com/in/aiden-johnson-35991a2b2/">
+  <a align="center" href="https://www.linkedin.com/in/aidenrjohnson/">
      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
    <a align="center" href="https://mail.google.com/mail/?view=cm&to=arjohnsonn12@gmail.com">
