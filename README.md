@@ -11,7 +11,6 @@
 <p align="center">
   <img href="https://github.com/arjohnsonn" src="https://img.shields.io/github/followers/arjohnsonn?logo=GitHub&style=for-the-badge" alt="GitHub followers">
   <img href="https://github.com/arjohnsonn" src="https://img.shields.io/github/stars/arjohnsonn?logo=github&style=for-the-badge" alt="GitHub Stars"> 
-  <img href="https://github.com/arjohnsonn" src="https://komarev.com/ghpvc/?username=arjohnsonn&style=for-the-badge&color=red" alt="Profile Views">
 </p>
 
 <!-- PR Heatmap -->
