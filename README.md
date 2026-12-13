@@ -16,14 +16,18 @@
 
 <!-- PR Heatmap -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/arjohnsonn/arjohnsonn/output/pr-stats-dark.svg#gh-dark-mode-only" alt="Pull request heatmap" />
-  <img src="https://raw.githubusercontent.com/arjohnsonn/arjohnsonn/output/pr-stats.svg#gh-light-mode-only" alt="Pull request heatmap" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjohnsonn/arjohnsonn/output/pr-stats-dark.svg" />
+    <img src="https://raw.githubusercontent.com/arjohnsonn/arjohnsonn/output/pr-stats.svg" alt="Pull request heatmap" />
+  </picture>
 </p>
 
 <!-- Streak Stats -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=arjohnsonn&theme=github-dark-blue&hide_border=true#gh-dark-mode-only" alt="GitHub streak" />
-  <img src="https://streak-stats.demolab.com?user=arjohnsonn&theme=default&hide_border=true#gh-light-mode-only" alt="GitHub streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=arjohnsonn&amp;theme=github-dark-blue&amp;hide_border=true" />
+    <img src="https://streak-stats.demolab.com?user=arjohnsonn&amp;theme=default&amp;hide_border=true" alt="GitHub streak" />
+  </picture>
 </p>
 
 <!-- Website -->
@@ -39,8 +43,10 @@
 <!-- Daily Stack -->
 <h3 align="center">Daily Stack</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,cloudflare,supabase,postgres,nodejs,threejs,py,blender,vitest,githubactions,pnpm&perline=7&theme=dark#gh-dark-mode-only" alt="Daily stack" />
-  <img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,cloudflare,supabase,postgres,nodejs,threejs,py,blender,vitest,githubactions,pnpm&perline=7&theme=light#gh-light-mode-only" alt="Daily stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cvite%2Ctailwind%2Ccloudflare%2Csupabase%2Cpostgres%2Cnodejs%2Cthreejs%2Cpy%2Cblender%2Cvitest%2Cgithubactions%2Cpnpm&amp;perline=7&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=ts%2Creact%2Cvite%2Ctailwind%2Ccloudflare%2Csupabase%2Cpostgres%2Cnodejs%2Cthreejs%2Cpy%2Cblender%2Cvitest%2Cgithubactions%2Cpnpm&amp;perline=7&amp;theme=light" alt="Daily stack" />
+  </picture>
 </p>
 
 <!-- Experience -->
