@@ -14,6 +14,18 @@
   <img href="https://github.com/arjohnsonn" src="https://komarev.com/ghpvc/?username=arjohnsonn&style=for-the-badge&color=red" alt="Profile Views">
 </p>
 
+<!-- PR Heatmap -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/arjohnsonn/arjohnsonn/output/pr-stats-dark.svg#gh-dark-mode-only" alt="Pull request heatmap" />
+  <img src="https://raw.githubusercontent.com/arjohnsonn/arjohnsonn/output/pr-stats.svg#gh-light-mode-only" alt="Pull request heatmap" />
+</p>
+
+<!-- Streak Stats -->
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=arjohnsonn&theme=github-dark-blue&hide_border=true#gh-dark-mode-only" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=arjohnsonn&theme=default&hide_border=true#gh-light-mode-only" alt="GitHub streak" />
+</p>
+
 <!-- Website -->
 <h3 align="center">Personal Website: <br /> https://aidenjohnson.dev<br /></h3>
 
@@ -22,6 +34,13 @@
 <p align="center">
  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgames.roblox.com%2Fv1%2Fgames%3FuniverseIds%3D4221645607&query=data%5B0%5D.visits&style=for-the-badge&label=Visits&color=white" alt="Game Visits"/>
  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgames.roblox.com%2Fv1%2Fgames%2Fvotes%3FuniverseIds%3D4221645607&query=data%5B0%5D.upVotes&style=for-the-badge&label=Likes&color=white" alt="Likes"/>
+</p>
+
+<!-- Daily Stack -->
+<h3 align="center">Daily Stack</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,cloudflare,supabase,postgres,nodejs,threejs,py,blender,vitest,githubactions,pnpm&perline=7&theme=dark#gh-dark-mode-only" alt="Daily stack" />
+  <img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,cloudflare,supabase,postgres,nodejs,threejs,py,blender,vitest,githubactions,pnpm&perline=7&theme=light#gh-light-mode-only" alt="Daily stack" />
 </p>
 
 <!-- Experience -->

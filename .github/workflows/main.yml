@@ -21,6 +21,10 @@ jobs:
     timeout-minutes: 10
     
     steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+
       # generates a snake game from a github user (<github_user_name>) contributions graph, output a svg animation at <svg_out_path>
       - name: generate github-contribution-grid-snake.svg
         uses: Platane/snk/svg-only@v3
@@ -33,9 +37,25 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           
           
+      - name: keep the previous PR stats card if this run cannot refresh it
+        run: |
+          for f in pr-stats.svg pr-stats-dark.svg; do
+            curl -fsSL "https://raw.githubusercontent.com/${{ github.repository }}/output/$f" -o "dist/$f" || true
+          done
+
+      - name: generate pr-stats.svg
+        id: pr_stats
+        run: node .github/scripts/pr-stats.mjs
+        env:
+          GITHUB_USER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.PR_STATS_TOKEN }}
+          TIME_ZONE: America/Chicago
+          OUT_DIR: dist
+
       # push the content of <build_dir> to a branch
       # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/<target_branch>/<file> , or as github page
       - name: push github-contribution-grid-snake.svg to the output branch
+        if: ${{ success() || steps.pr_stats.outcome == 'failure' }}
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
